@@ -1,0 +1,37 @@
+SOURCE : Service-Public.gouv.fr / DILA, fiche F1878 "Allocation de rentrée scolaire (ARS)"
+URL : https://www.service-public.gouv.fr/particuliers/vosdroits/F1878
+Fiche vérifiée le : 2026-08-04
+Lue le : 2026-12-13
+Licence : Licence Ouverte v2.0. Mention requise : Service-Public.gouv.fr/DILA.
+Nature de ce fichier : reprise résumée et reformulée, pour la rentrée 2026, France métropolitaine.
+
+== Conditions ==
+- L'enfant a entre 6 et 18 ans. L'âge se calcule au 31 décembre 2025.
+- Pour la rentrée 2026 : enfant né entre le 16 septembre 2008 et le 31 décembre 2020 inclus.
+- L'enfant est scolarisé ou inscrit au Cned à la rentrée 2026.
+- Un enfant instruit dans la famille ne donne pas droit à l'ARS.
+- En apprentissage, l'ARS est exclue si la rémunération dépasse un plafond.
+- Enfant confié par le juge à l'aide sociale à l'enfance : l'ARS est placée sur un compte bloqué
+  à la Caisse des dépôts, puis versée à l'enfant devenu majeur qui la demande.
+
+== Plafonds de ressources (rentrée 2026, revenu net catégoriel 2024, métropole) ==
+- 1 enfant : 28 956 EUR
+- 2 enfants : 35 638 EUR
+- 3 enfants : 42 320 EUR, puis + 6 682 EUR par enfant supplémentaire
+- En cas de léger dépassement : allocation différentielle (dégressive, calculée selon les revenus).
+
+== Montants par enfant, après CRDS (métropole) ==
+- 6 à 10 ans : 426,87 EUR
+- 11 à 14 ans : 450,41 EUR
+- 15 à 18 ans : 466,02 EUR
+
+== Démarches ==
+- Allocataire Caf ou MSA, enfant de moins de 16 ans : aucune démarche. Les déclarations de revenus
+  (2025 aux impôts, 2024 à la Caf ou MSA) doivent être faites.
+- Allocataire, enfant né entre le 16 septembre 2008 et le 31 décembre 2010 : mêmes déclarations,
+  plus une déclaration de scolarisation ou d'apprentissage sur le site de la Caf ou MSA.
+- Non-allocataire : déclaration de situation et de ressources 2024. Si un enfant de moins de 6 ans
+  est inscrit au CP, envoyer le certificat de scolarité.
+
+== Versement ==
+- Métropole : à partir du 18 août 2026.

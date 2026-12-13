@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "lu_le": "2026-12-13",
+    "perimetre": "France métropolitaine uniquement (Mayotte et DOM hors v1)",
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F1878"
+    ],
+    "fiche_verifiee_le": "2026-08-04",
+    "avertissement": "Saisi à la main depuis la fiche. À relire sur la fiche avant chaque usage. Information indicative."
+  },
+  "ars": {
+    "rentree": 2026,
+    "annee_ressources": 2024,
+    "ressources_reference": "revenu net catégoriel",
+    "age_apprecie_au": "2025-12-31",
+    "naissance_min": "2008-09-16",
+    "naissance_max": "2020-12-31",
+    "montants": [
+      { "age_min": 6,  "age_max": 10, "montant": 426.87 },
+      { "age_min": 11, "age_max": 14, "montant": 450.41 },
+      { "age_min": 15, "age_max": 18, "montant": 466.02 }
+    ],
+    "plafond": {
+      "1_enfant": 28956,
+      "2_enfants": 35638,
+      "3_enfants": 42320,
+      "par_enfant_supplementaire": 6682
+    },
+    "allocation_differentielle": {
+      "existe": true,
+      "modelisee": false,
+      "note": "Versement dégressif en cas de léger dépassement du plafond. Non calculé en v1 : renvoyer vers la CAF ou la MSA."
+    },
+    "a_verifier": []
+  }
+}
