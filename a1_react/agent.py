@@ -179,7 +179,7 @@ client=Anthropic()
 def call_llm(messages: list[dict], stop_sequences: list[str]) -> str:
     system = messages[0]["content"]
     r = client.messages.create(
-        model="claude-haiku-4-5",
+        model="claude-haiku-5-5",
         max_tokens=1024,
         system=system,
         messages=messages[1:],
@@ -210,7 +210,7 @@ def run_agent(question: str, llm=call_llm, max_iterations=6) -> str:
         resp=llm(messages, stop_sequences=["Observation:"]).strip()
         print(f"\nStep {step}: {resp.split('Final Answer:')[0].strip()}")
         if match := FINAL_RE.search(resp):
-            return match.group(1).strip( )
+            return match.group(1).strip()
         if match := ACTION_RE.search(resp):
             action, action_input = match.groups()
             if action is None:
@@ -220,9 +220,10 @@ def run_agent(question: str, llm=call_llm, max_iterations=6) -> str:
                     obs=run_tool(action, action_input)
                 except Exception as e:
                     obs=f"Error: {str(e)}"
+        elif "Action:" in resp:
+            obs = "Error: Malformed Action. Write 'Action: <tool>' then 'Action Input: <JSON>' on the next line."
         else:
-            obs="Error: Invalid format. No action found in the response."
-        print(f"Observation: {obs}")
+            return resp  
         messages.append({"role": "assistant", "content": resp})
         messages.append({"role": "user", "content": f"Observation: {obs}"})
     return "Stop loop: No final answer found."
